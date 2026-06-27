@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="unqualified" attributeFormDefault="unqualified">
+
+  <xs:element name="magasin" type="Tmagasin"/>
+
+  <xs:complexType name="Tmagasin">
+    <xs:sequence>
+      <xs:element name="produit"  type="Tproduit"  maxOccurs="unbounded"/>
+      <xs:element name="client"   type="Tclient"   maxOccurs="unbounded"/>
+      <xs:element name="commande" type="Tcommande" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="enseigne" type="xs:string" use="required"/>
+    <xs:anyAttribute namespace="##other" processContents="lax"/>
+  </xs:complexType>
+
+  <!-- Produit -->
+  <xs:complexType name="Tproduit">
+    <xs:sequence>
+      <xs:element name="nom"      type="Tnom"/>
+      <xs:element name="prix"     type="Tprix"/>
+      <xs:element name="quantite" type="Tquantite"/>
+    </xs:sequence>
+    <xs:attribute name="ref"   type="xs:string" use="required"/>
+    <xs:attribute name="promo" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Client -->
+  <xs:complexType name="Tclient">
+    <xs:sequence>
+      <xs:element name="nom"   type="TnomC"/>
+      <xs:element name="achat" type="Tachat"/>
+      <xs:element name="email" type="Temail"/>
+    </xs:sequence>
+    <xs:attribute name="id"       type="xs:string" use="required"/>
+    <xs:attribute name="fidelite" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Commande -->
+  <xs:complexType name="Tcommande">
+    <xs:sequence>
+      <xs:element name="date"      type="Tdate"/>
+      <xs:element name="livraison" type="Tlivraison"/>
+      <xs:element name="poids"     type="Tpoids"/>
+    </xs:sequence>
+    <xs:attribute name="num"  type="xs:string" use="required"/>
+    <xs:attribute name="paye" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Nom du Produit -->
+  <xs:complexType name="Tnom">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="marque" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Prix du Produit -->
+  <xs:complexType name="Tprix">
+    <xs:simpleContent>
+      <xs:extension base="xs:decimal">
+        <xs:attribute name="devise" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Quantite du Produit -->
+  <xs:complexType name="Tquantite">
+    <xs:simpleContent>
+      <xs:extension base="xs:positiveInteger">
+        <xs:attribute name="depot" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Nom du Client -->
+  <xs:complexType name="TnomC">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="ville" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Achat -->
+  <xs:complexType name="Tachat">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="total" type="xs:decimal"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Email du Client -->
+  <xs:complexType name="Temail">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="valide" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Date de Commande -->
+  <xs:complexType name="Tdate">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="format" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Livraison -->
+  <xs:complexType name="Tlivraison">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="mode" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Poids -->
+  <xs:complexType name="Tpoids">
+    <xs:simpleContent>
+      <xs:extension base="xs:decimal">
+        <xs:attribute name="unite" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+</xs:schema>

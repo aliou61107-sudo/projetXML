@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<magasin xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" enseigne="Tech-Store" xsi:noNamespaceSchemaLocation="notreShema.xsd">
+   <produit ref="PC-01" promo="Oui">
+           <nom marque="HP">Laptop Omen</nom>
+           <prix devise="TND">3500</prix>
+           <quantite depot="A">5</quantite>
+   </produit>
+   <produit ref="MS-02" promo="Non">
+           <nom marque="Logi">Mouse G502</nom>
+           <prix devise="TND">250</prix>
+          <quantite depot="B">20</quantite>
+    </produit>
+           <produit ref="KB-03" promo="Oui">
+           <nom marque="Razer">BlackWidow</nom>
+           <prix devise="TND">450</prix>
+          <quantite depot="A">12</quantite>
+    </produit>
+    <produit ref="MN-04" promo="Non">
+          <nom marque="Dell">Monitor 24</nom>
+          <prix devise="TND">600</prix>
+          <quantite depot="C">8</quantite>
+    </produit>
+           <produit ref="HD-05" promo="Non">
+           <nom marque="Sony">WH1000XM4</nom>
+           <prix devise="TND">900</prix>
+           <quantite depot="B">3</quantite>
+    </produit>
+    <produit ref="TB-06" promo="Oui">
+          <nom marque="Samsung">Galaxy Tab S9</nom>
+          <prix devise="TND">2100</prix>
+          <quantite depot="A">15</quantite>
+    </produit> 
+    <produit ref="CP-07" promo="Non">
+          <nom marque="Intel">Core i9- 14900K</nom>
+          <prix devise="TND">1850</prix>
+          <quantite depot="C">4</quantite>
+    </produit>
+     <produit ref="GP-08" promo="Non">
+           <nom marque="Nvidia">RTX 4080</nom>
+           <prix devise="TND">4200</prix>
+           <quantite depot="B">2</quantite>
+     </produit>
+     <produit ref="SS-09" promo="Oui">
+           <nom marque="Crucial">SSD 2To NVMe</nom>
+           <prix devise="TND">550</prix>
+           <quantite depot="A">25</quantite>
+     </produit>
+     <produit ref="WC-10" promo="Non">
+           <nom marque="Logi">Brio 4K Web</nom>
+           <prix devise="TND">480</prix>
+           <quantite depot="B">10</quantite>
+     </produit>
+    <client id="C-100" fidelite="Or">
+            <nom ville="Tunis">Ali</nom>
+            <achat total="5000">Dernier: PC</achat>
+            <email valide="Oui">ali@mail.com</email>
+    </client>
+     <client id="C-101" fidelite="Bronze">
+         <nom ville="Sousse">Sara</nom>
+         <achat total="200">Dernier: Mouse</achat>
+         <email valide="Oui">sara@mail.com</email>
+     </client>
+     <client id="C-102" fidelite="Argent">
+         <nom ville="Sfax">Mourad</nom>
+         <achat total="1500">Dernier: Monitor</achat>
+         <email valide="Non">m@mail.com</email>
+     </client>
+     <client id="C-103" fidelite="Or">
+         <nom ville="Bizerte">Leila</nom>
+         <achat total="8000">Dernier: Laptop</achat>
+         <email valide="Oui">l@mail.com</email>
+     </client>
+     <client id="C-104" fidelite="None">
+         <nom ville="Tunis">Fedi</nom>
+         <achat total="50">Dernier: Cable</achat>
+         <email valide="Oui">f@mail.com</email>
+     </client>
+     <client id="C-105" fidelite="Argent">
+           <nom ville="Djerba">Youssef</nom>
+           <achat total="3200">Dernier:Tablette</achat>
+           <email valide="Oui">y.jouini@mail.tn</email>
+     </client>
+     <client id="C-106" fidelite="Or">
+           <nom ville="Nabeul">Emna</nom>
+           <achat total="12000">Dernier: Setup Complet</achat>
+           <email valide="Oui">emna.tech@mail.com</email>
+     </client>
+     <client id="C-107" fidelite="Bronze">
+           <nom ville="Gabes">Karim</nom>
+           <achat total="450">Dernier: Clavier</achat>
+           <email valide="Oui">karim.k@mail.com</email>
+     </client>
+     <client id="C-108" fidelite="Argent">
+           <nom ville="Tunis">Sonia</nom>
+           <achat total="2800">Dernier: GPU</achat>
+           <email valide="Non">sonia.b@mail.tn</email>
+     </client>
+     <client id="C-109" fidelite="None">
+           <nom ville="Monastir">Hedi</nom>
+           <achat total="120">Dernier: Cle USB</achat>
+           <email valide="Oui">hedi.m@mail.com</email>
+     </client>
+     <commande num="CMD-01" paye="Oui">
+           <date format="JJ/MM">01/03</date>
+           <livraison mode="Express">En cours</livraison>
+           <poids unite="kg">2.5</poids>
+     </commande>
+     <commande num="CMD-02" paye="Non">
+           <date format="JJ/MM">01/03</date>
+           <livraison mode="Standard">Attente</livraison>
+           <poids unite="kg">0.5</poids>
+     </commande>
+     <commande num="CMD-03" paye="Oui">
+           <date format="JJ/MM">28/02</date>
+           <livraison mode="Relais">Livre</livraison>
+           <poids unite="kg">5.0</poids>
+      </commande>
+      <commande num="CMD-04" paye="Oui">
+          <date format="JJ/MM">01/03</date>
+          <livraison mode="Express">Prepare</livraison>
+          <poids unite="kg">1.2</poids>
+      </commande>
+     <commande num="CMD-05" paye="Oui">
+         <date format="JJ/MM">27/02</date>
+         <livraison mode="Standard">Livre</livraison>
+         <poids unite="kg">3.0</poids>
+     </commande>
+    <commande num="CMD-06" paye="Oui">
+          <date format="JJ/MM">01/03</date>
+          <livraison mode="Relais">Expedie</livraison>
+          <poids unite="kg">0.8</poids>
+    </commande>
+     <commande num="CMD-07" paye="Non">
+         <date format="JJ/MM">01/03</date>
+         <livraison mode="Standard">Attente Paiement</livraison>
+         <poids unite="kg">10.2</poids>
+     </commande>
+     <commande num="CMD-08" paye="Oui">
+         <date format="JJ/MM">01/03</date>
+         <livraison mode="Express">En cours</livraison>
+         <poids unite="kg">1.5</poids>
+     </commande>
+     <commande num="CMD-09" paye="Oui">
+         <date format="JJ/MM">26/02</date>
+         <livraison mode="Standard">Livre</livraison>
+         <poids unite="kg">0.3</poids>
+     </commande>
+     <commande num="CMD-10" paye="Oui">
+         <date  format="JJ/MM">01/03</date>
+         <livraison mode="Express">Prepare</livraison>
+         <poids unite="kg">4.1</poids>
+     </commande>
+</magasin>

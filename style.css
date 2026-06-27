@@ -1,0 +1,223 @@
+/* BASE */
+body {
+    background-color: #eef2f7;
+    color: #1a1d2e;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.page-description {
+    color: #555;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+/* NAVBAR */
+#mainNav {
+    background-color: #12141f;
+    border-bottom: 1px solid #2a2d3e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: flex-start; /* Align menu to the left */
+    text-align: left; /* Align menu to the left using block and inline behavior */
+}
+
+#mainNav .menu-list {
+    display: inline-block; /* Ensure menu items behave as inline elements */
+    gap: 1rem;
+}
+
+#mainNav .menu-link {
+    color: #7a7f9a;
+    padding: 0.55rem 0.75rem;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+#mainNav .menu-link:hover,
+#mainNav .menu-link.active {
+    background-color: #6c63ff;
+    color: #fff;
+}
+
+/* DROPDOWN MENU FOR ADMIN */
+#adminDropdown {
+    position: absolute;
+    top: 100%;
+    right: 0; /* Dropdown appears to the right */
+    background-color: #1a1d2e;
+    border: 1px solid #2a2d3e;
+    border-radius: 8px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+#adminDropdown .dropdown-item {
+    color: #7a7f9a;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+#adminDropdown .dropdown-item:hover {
+    background-color: #6c63ff;
+    color: #fff;
+}
+
+/* SHOW DROPDOWN ON CLICK */
+#adminMenu:focus + #adminDropdown,
+#adminMenu:hover + #adminDropdown {
+    display: flex;
+}
+
+/* BUTTONS */
+.btn-primary {
+    background-color: #6c63ff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #5846d6;
+}
+
+/* CARDS */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    margin: 1rem auto;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PAGINATION */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    position: relative;
+    z-index: 10;
+}
+
+.pagination .page-item {
+    margin: 0 0.5rem;
+}
+
+.pagination .page-link {
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: #6c63ff;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.pagination .page-link:hover {
+    background-color: #6c63ff;
+    color: #fff;
+}
+
+/* CENTRER LA PAGINATION */
+#paginationProduits,
+#paginationClients,
+#paginationCommandes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #12141f;
+    color: #7a7f9a;
+    border-color: #2a2d3e !important;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+/* TABLES */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 1rem;
+    text-align: left;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.table th, .table td {
+    padding: 0.75rem 1rem;
+    border: 1px solid #ddd; /* Added vertical borders */
+}
+
+.table th {
+    background-color: #6c63ff;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+}
+
+.table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.table tr:hover {
+    background-color: #e6e6ff;
+}
+
+.table-dark {
+    background-color: #1a1d2e;
+    color: #e0e0e0;
+    border: 1px solid #2a2d3e;
+}
+
+.table-dark th, .table-dark td {
+    border: 1px solid #2a2d3e; /* Added vertical borders for dark tables */
+}
+
+.table-dark th {
+    background-color: #12141f;
+    color: #6c63ff;
+}
+
+.table-dark tr:nth-child(even) {
+    background-color: #22263a;
+}
+
+.table-dark tr:hover {
+    background-color: #2a2d3e;
+}
+
